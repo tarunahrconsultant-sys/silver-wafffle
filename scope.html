@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>a function can access variable define inside the function</h3>
+    <button onclick="myfunction()">click if u dare</button>
+    <h2 id="x"></h2>
+    <h2 id="t"></h2>
+    <script>
+        var x = 5
+        function myfunction() {
+            var t = 4
+            document.getElementById("x").innerHTML = x * t
+        }
+        document.getElementById("t").innerHTML = x 
+    </script>
+</body>
+
+</html>
